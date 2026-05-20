@@ -2,6 +2,8 @@
 
 AI-powered product operations platform that turns fragmented customer feedback into prioritized roadmap intelligence.
 
+![AI Product Feedback](assets/images/ai-product-feedback.png)
+
 ## Product Goal
 Help product teams ingest feedback from multiple sources, analyze it with AI, and convert it into actionable decisions, executive reporting, and roadmap prioritization.
 
