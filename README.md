@@ -1,3 +1,9 @@
+[![CI](https://github.com/krishnarawatsf/ai-product-feedback-intelligence-system/actions/workflows/python.yml/badge.svg)](https://github.com/krishnarawatsf/ai-product-feedback-intelligence-system/actions)
+[![License](https://img.shields.io/github/license/krishnarawatsf/ai-product-feedback-intelligence-system.svg)](https://github.com/krishnarawatsf/ai-product-feedback-intelligence-system/blob/main/LICENSE)
+[![GitHub release](https://img.shields.io/github/v/release/krishnarawatsf/ai-product-feedback-intelligence-system.svg)](https://github.com/krishnarawatsf/ai-product-feedback-intelligence-system/releases)
+[![codecov](https://codecov.io/gh/krishnarawatsf/ai-product-feedback-intelligence-system/branch/main/graph/badge.svg)](https://codecov.io/gh/krishnarawatsf/ai-product-feedback-intelligence-system)
+[![Dependabot status](https://img.shields.io/github/dependabot/krishnarawatsf/ai-product-feedback-intelligence-system.svg)](https://github.com/krishnarawatsf/ai-product-feedback-intelligence-system/network/alerts)
+
 # AI Product Feedback Intelligence System
 
 AI-powered product operations platform that turns fragmented customer feedback into prioritized roadmap intelligence.
