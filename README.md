@@ -50,3 +50,6 @@ Help product teams ingest feedback from multiple sources, analyze it with AI, an
 
 ## Next Step
 Implement the backend domain model and API contracts first, then wire the dashboard to seeded data so the product feels real quickly.
+
+## Contributing
+Thanks for checking out this project — to contribute, open an issue describing the change, then submit a PR with tests where applicable. See `CONTRIBUTING.md` for more.
